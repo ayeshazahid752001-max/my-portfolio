@@ -1,39 +1,6 @@
 (function () {
   "use strict";
 
-  const root = document.documentElement;
-
-  /* ---------- Theme toggle ---------- */
-  const THEME_KEY = "portfolio-theme";
-  const toggle = document.getElementById("theme-toggle");
-
-  function setTheme(theme) {
-    if (theme === "dark" || theme === "light") {
-      root.setAttribute("data-theme", theme);
-    } else {
-      root.removeAttribute("data-theme");
-    }
-    try {
-      if (theme) localStorage.setItem(THEME_KEY, theme);
-      else localStorage.removeItem(THEME_KEY);
-    } catch (_) {
-      /* storage may be unavailable */
-    }
-  }
-
-  let saved = null;
-  try { saved = localStorage.getItem(THEME_KEY); } catch (_) {}
-  if (saved === "dark" || saved === "light") root.setAttribute("data-theme", saved);
-
-  if (toggle) {
-    toggle.addEventListener("click", () => {
-      const isDark = root.getAttribute("data-theme") === "dark" ||
-        (root.getAttribute("data-theme") !== "light" &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches);
-      setTheme(isDark ? "light" : "dark");
-    });
-  }
-
   /* ---------- Mobile navigation ---------- */
   const navToggle = document.getElementById("nav-toggle");
   const nav = document.getElementById("primary-nav");
@@ -59,7 +26,7 @@
     });
   }
 
-  /* ---------- Header shadow on scroll ---------- */
+  /* ---------- Header state on scroll ---------- */
   const header = document.getElementById("site-header");
   const onScroll = () => {
     if (header) header.classList.toggle("scrolled", window.scrollY > 8);
