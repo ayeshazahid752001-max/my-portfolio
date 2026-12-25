@@ -17,7 +17,7 @@
   --accent-2: #ff6b6f;
   --gold: #d8a25e;
 
-  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-display: "Bodoni Moda", "Didot", "Bodoni MT", Georgia, "Times New Roman", serif;
   --font-heavy: "Archivo Black", "Arial Black", sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 
@@ -76,9 +76,9 @@ em { font-style: italic; color: var(--accent-2); }
 
 .display {
   font-family: var(--font-display);
-  font-weight: 900;
+  font-weight: 600;
   line-height: 1.02;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
   font-size: clamp(2.1rem, 5.2vw, 3.6rem);
   margin: 0 0 0.5rem;
 }
@@ -221,12 +221,13 @@ em { font-style: italic; color: var(--accent-2); }
 
 .hero-title {
   font-family: var(--font-display);
-  font-weight: 900;
-  font-style: italic;
+  font-weight: 500;
+  font-style: normal;
+  font-optical-sizing: auto;
   font-size: clamp(4rem, 17.5vw, 14rem);
   line-height: 0.82;
-  letter-spacing: -0.04em;
-  margin: 0 0 0.1em -0.03em;
+  letter-spacing: -0.025em;
+  margin: 0 0 0.1em -0.02em;
   color: var(--cream);
 }
 
