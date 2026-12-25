@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Your Name — Web Developer & Designer." />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-mark">YN</span>
+        <span class="brand-text">Your Name</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hello, I&rsquo;m</p>
+          <h1>Your Name</h1>
+          <p class="hero-role">Web Developer &amp; Designer</p>
+          <p class="hero-text">
+            I build clean, accessible, and fast digital experiences. Replace this text
+            with a short introduction about who you are and what you love to create.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <ul class="hero-stats" aria-label="Quick facts">
+            <li><strong>10+</strong><span>Projects</span></li>
+            <li><strong>3+</strong><span>Years coding</span></li>
+            <li><strong>∞</strong><span>Curiosity</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <div class="avatar-wrap">
+            <div class="avatar-ring"></div>
+            <div class="avatar">YN</div>
+            <span class="chip chip-1">HTML</span>
+            <span class="chip chip-2">CSS</span>
+            <span class="chip chip-3">JavaScript</span>
+            <span class="chip chip-4">GitHub</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">About me</p>
+          <h2>A little about who I am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I&rsquo;m a passionate developer based in <strong>[Your City]</strong>. I enjoy turning
+              ideas into polished, responsive websites and learning new tools along the way.
+            </p>
+            <p>
+              This is placeholder text. Use this space to share your story, your interests,
+              and what kind of work you&rsquo;re looking for. Keep it short, friendly, and personal.
+            </p>
+            <ul class="check-list">
+              <li>Building responsive, accessible interfaces</li>
+              <li>Writing clean and maintainable code</li>
+              <li>Learning something new every week</li>
+            </ul>
+          </div>
+          <aside class="about-card reveal">
+            <h3>Quick facts</h3>
+            <dl>
+              <div><dt>Name</dt><dd>Your Name</dd></div>
+              <div><dt>Role</dt><dd>Web Developer</dd></div>
+              <div><dt>Location</dt><dd>[Your City]</dd></div>
+              <div><dt>Status</dt><dd>Open to opportunities</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+          <p class="section-sub">A few placeholder projects — swap in your own repositories and links.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-1" aria-hidden="true">01</div>
+            <div class="project-body">
+              <h3>Project One</h3>
+              <p>A short description of the project: what problem it solves, what you built, and the result.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a href="#" aria-label="Project One live demo">Live demo →</a>
+                <a href="#" aria-label="Project One source code">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-2" aria-hidden="true">02</div>
+            <div class="project-body">
+              <h3>Project Two</h3>
+              <p>A short description of the project: the idea, your role, the tech used, and what you learned.</p>
+              <ul class="tags"><li>React</li><li>API</li></ul>
+              <div class="project-links">
+                <a href="#" aria-label="Project Two live demo">Live demo →</a>
+                <a href="#" aria-label="Project Two source code">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb thumb-3" aria-hidden="true">03</div>
+            <div class="project-body">
+              <h3>Project Three</h3>
+              <p>A short description of the project: what makes it interesting and why you&rsquo;re proud of it.</p>
+              <ul class="tags"><li>Python</li><li>Automation</li></ul>
+              <div class="project-links">
+                <a href="#" aria-label="Project Three live demo">Live demo →</a>
+                <a href="#" aria-label="Project Three source code">Source code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Toolbox</p>
+          <h2>Skills &amp; tools</h2>
+        </div>
+        <ul class="skills-grid reveal">
+          <li class="skill"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><span>HTML5</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">#</span><span>CSS3</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">JS</span><span>JavaScript</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">⚛</span><span>React</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">⌘</span><span>Git &amp; GitHub</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">◈</span><span>Responsive Design</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">✦</span><span>UI / UX</span></li>
+          <li class="skill"><span class="skill-icon" aria-hidden="true">☁</span><span>Deployment</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Let&rsquo;s talk</p>
+          <h2>Have an idea or opportunity?</h2>
+          <p>I&rsquo;m always happy to connect. Replace the links below with your real contact details.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:you@example.com">you@example.com</a>
+            <a class="btn btn-ghost" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2025</span> Your Name. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
