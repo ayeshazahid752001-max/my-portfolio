@@ -4,14 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portfolio of Ayesha Zahid — BS English Student from Okara." />
+  <meta name="theme-color" content="#2a0409" />
   <title>Ayesha Zahid — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,900;1,6..96,400;1,6..96,500;1,6..96,700;1,6..96,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
     <div class="container header-inner">
@@ -28,7 +33,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="header-cta" href="#contact">Let&rsquo;s talk</a>
+        <a class="header-cta magnetic" href="#contact">Let&rsquo;s talk <span aria-hidden="true">&rarr;</span></a>
         <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
           <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
@@ -42,38 +47,41 @@
       <div class="hero-glow" aria-hidden="true"></div>
 
       <div class="container hero-inner">
-        <div class="hero-head reveal">
-          <p class="hero-eyebrow">Hello, I&rsquo;m Ayesha Zahid</p>
-          <h1 class="hero-title">Portfolio</h1>
+        <div class="hero-top reveal">
+          <p class="hero-kicker">Portfolio <span aria-hidden="true">&mdash;</span> 2025</p>
+          <h1 class="hero-title" data-parallax="8">Portfolio</h1>
         </div>
 
         <div class="hero-stage">
-          <div class="hero-side hero-side-left reveal">
-            <span>Reader</span>
-            <span>Writer</span>
-            <span>Thinker</span>
+          <div class="hero-side-left reveal">
+            <p class="hero-words">
+              <span>Reader</span>
+              <span>Writer</span>
+              <span>Thinker</span>
+            </p>
             <p class="hero-note">
               Student of BS English<br />
               Based in Okara, Pakistan
             </p>
           </div>
 
-          <div class="hero-portrait reveal" aria-label="Ayesha Zahid monogram">
-            <div class="portrait-ring portrait-ring-1" aria-hidden="true"></div>
-            <div class="portrait-ring portrait-ring-2" aria-hidden="true"></div>
-            <!-- To use a real photo: replace the .portrait-monogram div with
-                 <img class="portrait-photo" src="assets/ayesha.jpg" alt="Ayesha Zahid" /> -->
-            <div class="portrait-monogram" aria-hidden="true">
-              <span>A</span>
-              <span>Z</span>
+          <div class="hero-portrait reveal">
+            <div class="portrait-inner" data-parallax="14" aria-label="Ayesha Zahid monogram">
+              <div class="portrait-ring portrait-ring-1" aria-hidden="true"></div>
+              <div class="portrait-ring portrait-ring-2" aria-hidden="true"></div>
+              <!-- To use a real photo: replace the .portrait-monogram div with
+                   <img class="portrait-photo" src="assets/ayesha.jpg" alt="Ayesha Zahid" /> -->
+              <div class="portrait-monogram" aria-hidden="true">
+                <span>A</span>
+                <span>Z</span>
+              </div>
             </div>
-            <span class="portrait-badge">BS English</span>
           </div>
 
-          <div class="hero-side hero-side-right reveal">
-            <span class="hero-name">Ayesha Zahid</span>
-            <span class="hero-big">English</span>
-            <span class="hero-big">Student</span>
+          <div class="hero-side-right reveal">
+            <p class="hero-name">Ayesha Zahid</p>
+            <p class="hero-big" data-parallax="6">English</p>
+            <p class="hero-big" data-parallax="10">Student</p>
           </div>
         </div>
 
@@ -111,11 +119,11 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">About me</p>
-          <h2 class="display">A little about<br /><em>who I am</em></h2>
+          <h2 class="display">A little about <em>who I am</em></h2>
         </div>
 
         <div class="about-grid">
-          <div class="about-card reveal">
+          <aside class="about-card tilt reveal">
             <div class="about-monogram" aria-hidden="true">
               <span>AZ</span>
               <small>Ayesha Zahid</small>
@@ -126,7 +134,7 @@
               <li><span>City</span><strong>Okara, Pakistan</strong></li>
               <li><span>Focus</span><strong>Literature &amp; Writing</strong></li>
             </ul>
-          </div>
+          </aside>
 
           <div class="about-copy reveal">
             <p class="about-lead">
@@ -138,69 +146,69 @@
               reading, and creative writing. This space is where I share my work, ideas, and the things
               I create while finding my voice as a writer.
             </p>
-            <ul class="check-list">
+            <ul class="about-list">
               <li>Reading and analyzing literature</li>
               <li>Writing clear and creative content</li>
               <li>Learning something new every week</li>
             </ul>
-            <a class="text-link" href="#work">See my work <span aria-hidden="true">&rarr;</span></a>
+            <a class="text-link magnetic" href="#work">See my work <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Services / What I do -->
+    <!-- Services -->
     <section class="section section-alt" id="services">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">What I do</p>
-          <h2 class="display">Skills &amp;<br /><em>strengths</em></h2>
+          <h2 class="display">Skills &amp; <em>strengths</em></h2>
           <p class="section-sub">The areas I&rsquo;m developing through my degree and personal practice.</p>
         </div>
 
         <div class="services-grid">
-          <article class="service-card reveal">
+          <article class="service-card tilt reveal">
             <span class="service-num">01</span>
             <h3>Creative Writing</h3>
             <p>Poems, stories, and personal essays where I explore ideas and experiment with voice and style.</p>
-            <ul class="tags"><li>Stories</li><li>Poetry</li><li>Essays</li></ul>
+            <p class="service-meta">Stories, poetry, essays</p>
           </article>
 
-          <article class="service-card reveal">
+          <article class="service-card tilt reveal">
             <span class="service-num">02</span>
             <h3>Literature Analysis</h3>
             <p>Close reading of novels, poems, and plays to understand themes, characters, and context.</p>
-            <ul class="tags"><li>Close reading</li><li>Themes</li><li>Criticism</li></ul>
+            <p class="service-meta">Close reading, themes, criticism</p>
           </article>
 
-          <article class="service-card reveal">
+          <article class="service-card tilt reveal">
             <span class="service-num">03</span>
             <h3>Research &amp; Communication</h3>
             <p>Finding reliable sources, organizing ideas clearly, and presenting them with confidence.</p>
-            <ul class="tags"><li>Research</li><li>Presenting</li><li>Discussion</li></ul>
+            <p class="service-meta">Research, presenting, discussion</p>
           </article>
 
-          <article class="service-card reveal">
+          <article class="service-card tilt reveal">
             <span class="service-num">04</span>
             <h3>Content Writing</h3>
             <p>Writing clean, engaging text for blogs, social posts, and creative projects.</p>
-            <ul class="tags"><li>Blogs</li><li>Editing</li><li>Copy</li></ul>
+            <p class="service-meta">Blogs, editing, copy</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Work / Projects -->
+    <!-- Work -->
     <section class="section" id="work">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Selected work</p>
-          <h2 class="display">Things I&rsquo;ve<br /><em>been creating</em></h2>
+          <h2 class="display">Things I&rsquo;ve <em>been creating</em></h2>
           <p class="section-sub">Placeholder projects &mdash; swap in your own writing, links, and files.</p>
         </div>
 
         <div class="work-grid">
-          <article class="work-card reveal">
+          <article class="work-card tilt reveal">
             <div class="work-thumb thumb-1" aria-hidden="true">
               <span class="work-index">01</span>
               <span class="work-word">Essays</span>
@@ -208,7 +216,7 @@
             <div class="work-body">
               <h3>Writing Portfolio</h3>
               <p>A collection of essays, reflections, and short pieces written during my studies.</p>
-              <ul class="tags"><li>Writing</li><li>Essays</li></ul>
+              <p class="work-meta">Writing &mdash; Essays</p>
               <div class="work-links">
                 <a href="#">Read more <span aria-hidden="true">&rarr;</span></a>
                 <a href="#">View source</a>
@@ -216,7 +224,7 @@
             </div>
           </article>
 
-          <article class="work-card reveal">
+          <article class="work-card tilt reveal">
             <div class="work-thumb thumb-2" aria-hidden="true">
               <span class="work-index">02</span>
               <span class="work-word">Poetry</span>
@@ -224,7 +232,7 @@
             <div class="work-body">
               <h3>Creative Corner</h3>
               <p>Poems and short stories exploring imagination, emotion, and everyday life.</p>
-              <ul class="tags"><li>Poetry</li><li>Stories</li></ul>
+              <p class="work-meta">Poetry &mdash; Stories</p>
               <div class="work-links">
                 <a href="#">Read more <span aria-hidden="true">&rarr;</span></a>
                 <a href="#">View source</a>
@@ -232,7 +240,7 @@
             </div>
           </article>
 
-          <article class="work-card reveal">
+          <article class="work-card tilt reveal">
             <div class="work-thumb thumb-3" aria-hidden="true">
               <span class="work-index">03</span>
               <span class="work-word">Research</span>
@@ -240,7 +248,7 @@
             <div class="work-body">
               <h3>Literature Review</h3>
               <p>Research notes and analyses of literary texts, authors, and critical perspectives.</p>
-              <ul class="tags"><li>Research</li><li>Analysis</li></ul>
+              <p class="work-meta">Research &mdash; Analysis</p>
               <div class="work-links">
                 <a href="#">Read more <span aria-hidden="true">&rarr;</span></a>
                 <a href="#">View source</a>
@@ -257,18 +265,18 @@
         <div class="contact-panel reveal">
           <div class="contact-copy">
             <p class="eyebrow">Let&rsquo;s connect</p>
-            <h2 class="display">Have an idea<br /><em>or a question?</em></h2>
+            <h2 class="display">Have an idea <em>or a question?</em></h2>
             <p class="contact-text">
               I&rsquo;m always happy to connect with fellow readers, writers, and learners. Send a
               message and let&rsquo;s start a conversation.
             </p>
             <div class="contact-actions">
-              <a class="btn btn-primary" href="mailto:ayeshazahid752001@gmail.com">Email me</a>
-              <a class="btn btn-ghost" href="https://github.com/ayeshazahid752001-max" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-primary magnetic" href="mailto:ayeshazahid752001@gmail.com">Email me</a>
+              <a class="btn btn-ghost magnetic" href="https://github.com/ayeshazahid752001-max" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
 
-          <div class="contact-card">
+          <div class="contact-card tilt reveal">
             <h3>Contact details</h3>
             <ul class="contact-list">
               <li><span>Email</span><a href="mailto:ayeshazahid752001@gmail.com">ayeshazahid752001@gmail.com</a></li>
@@ -285,7 +293,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>&copy; <span id="year">2025</span> Ayesha Zahid. BS English Student.</p>
-      <a href="#home" class="back-top">Back to top <span aria-hidden="true">&uarr;</span></a>
+      <a href="#home" class="back-top magnetic">Back to top <span aria-hidden="true">&uarr;</span></a>
     </div>
   </footer>
 
