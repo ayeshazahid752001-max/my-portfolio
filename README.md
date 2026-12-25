@@ -9,6 +9,8 @@ A deep-burgundy editorial portfolio website built with plain **HTML, CSS, and Ja
 - Hero with monogram portrait (easy to swap for a real photo)
 - Scrolling marquee, about, skills, selected work, and contact sections
 - Mobile navigation and scroll-reveal animations (respects `prefers-reduced-motion`)
+- Cursor tracking, magnetic buttons, subtle card tilt, and pointer parallax on desktop
+- Lightweight vanilla JS (no framework) for fast loads on low-end devices
 - Fully responsive, deployable on GitHub Pages
 
 ## Preview locally
